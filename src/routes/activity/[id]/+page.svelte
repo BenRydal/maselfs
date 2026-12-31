@@ -1,8 +1,8 @@
 <script lang="ts">
 	import type { PageData } from './$types';
-	import ActivityIcon from '$lib/components/ActivityIcon.svelte';
-	import { getActivityColors } from '$lib/data/activities';
-	import { AlertCircle, CheckCircle, BookOpen, Video, FileText, ArrowRight, Clock } from 'lucide-svelte';
+	import ActivityIcon from '#lib/components/ActivityIcon.svelte';
+	import { getActivityColors } from '#lib/data/activities.ts';
+	import { AlertCircle, CheckCircle, BookOpen, Video, FileText, ArrowRight, Clock } from '@lucide/svelte';
 
 	let { data }: { data: PageData } = $props();
 

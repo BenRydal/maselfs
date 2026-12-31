@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { activities } from '$lib/data/activities';
-  import ActivityIcon from '$lib/components/ActivityIcon.svelte';
-  import { ChevronDown, Menu, X } from 'lucide-svelte';
+  import { activities } from '#lib/data/activities.ts';
+  import ActivityIcon from '#lib/components/ActivityIcon.svelte';
+  import { ChevronDown, Menu, X } from '@lucide/svelte';
 
   let mobileMenuOpen = $state(false);
   let activitiesDropdownOpen = $state(false);

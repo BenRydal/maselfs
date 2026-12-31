@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { activities } from '$lib/data/activities';
-	import { BookOpen, Video } from 'lucide-svelte';
+	import { activities } from '#lib/data/activities.ts';
+	import { BookOpen, Video } from '@lucide/svelte';
 
 	// Collect all unique readings from activities
 	const allReadings = activities.flatMap(a =>
