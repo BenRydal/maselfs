@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { activities, getActivityColors } from '$lib/data/activities';
-	import { studentQuotes } from '$lib/data/quotes';
-	import ActivityIcon from '$lib/components/ActivityIcon.svelte';
-	import { ChevronRight, ArrowRight, Quote } from 'lucide-svelte';
+	import { activities, getActivityColors } from '#lib/data/activities.ts';
+	import { studentQuotes } from '#lib/data/quotes.ts';
+	import ActivityIcon from '#lib/components/ActivityIcon.svelte';
+	import { ChevronRight, ArrowRight, Quote } from '@lucide/svelte';
 </script>
 
 <svelte:head>

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { FileText, Mail } from 'lucide-svelte';
+	import { FileText, Mail } from '@lucide/svelte';
 
 	const teamMembers = [
 		{

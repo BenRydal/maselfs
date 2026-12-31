@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { getActivity, getNextActivity } from '$lib/data/activities';
+import { getActivity, getNextActivity } from '#lib/data/activities.ts';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = ({ params }) => {

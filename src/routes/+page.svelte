@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { ArrowRight, Quote } from 'lucide-svelte';
-	import { studentQuotes, homepageQuoteIndices } from '$lib/data/quotes';
+	import { ArrowRight, Quote } from '@lucide/svelte';
+	import { studentQuotes, homepageQuoteIndices } from '#lib/data/quotes.ts';
 
 	const displayQuotes = homepageQuoteIndices.map(i => studentQuotes[i]);
 </script>
